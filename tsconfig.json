@@ -1,0 +1,9 @@
+// Compile/Transpile ts en js.
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es2017",
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true
+  }
+}
